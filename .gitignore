@@ -12,3 +12,5 @@ models/
 *.wav
 tools/style-transfer/*_work/
 tools/style-transfer/test_styled*
+**/.hyperframes/
+**/.transcode-cache/
