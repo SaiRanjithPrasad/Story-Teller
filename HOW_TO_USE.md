@@ -143,8 +143,10 @@ Inside Claude Code, with the video file path ready, pick one:
   pattern — it holds the reference clip plus a measured grammar (shot
   lengths, cut rhythm, canvas facts) that `/hyperframes` can reuse via its
   "From a reference" workflow to make a new episode on a different topic in
-  that same pacing/look. Add a new folder the same way for each style your
-  team wants to reuse.
+  that same pacing/look. Current styles: `Wolf and Pig videos` (9:16 noir cartoon) and
+  `Indian Spiritual` (16:9 cinematic mythology paintings, sentence captions),
+  `Health` (9:16 3D-anatomy explainer, white/yellow caps text, 4 continuous 10 s shots).
+  Add a new folder the same way for each style your team wants to reuse.
 
 These build into the `hyperframes-project/` folder.
 
@@ -175,8 +177,15 @@ These build into the `hyperframes-project/` folder.
 cd hyperframes-project
 npm run dev       # live preview in browser
 npm run check     # validate the composition
-npm run render    # render to MP4; move/copy the result into ../export/
+npm run render    # render to MP4
+../scripts/finalize_vertical.sh renders/<file>.mp4 "../export/<Title>.mp4"   # delivery encode
 ```
+
+**Shorts/Reels rule:** the render must be exactly 1080x1920 (9:16). Keep captions and key
+content inside the safe area: x 60-960, y 270-1440 (top ~14% and bottom ~25% are covered by
+the YouTube/Instagram interface). In compositions put caption blocks at `top: 1215px`.
+`finalize_vertical.sh` fits any source aspect (never crops; 16:9 sits on a blurred copy of itself)
+and encodes H.264 High / 30fps / AAC 48k stereo with faststart for upload.
 
 ---
 

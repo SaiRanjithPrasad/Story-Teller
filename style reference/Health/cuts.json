@@ -1,0 +1,20 @@
+{
+ "ok": true,
+ "video": "../style reference/Health/Health reference.mp4",
+ "start": 0,
+ "end": 40.133,
+ "fps": 30,
+ "cuts": [
+  { "t": 10.033, "frame": 301, "change": 54.5 },
+  { "t": 20.067, "frame": 602, "change": 54.8 },
+  { "t": 30.1, "frame": 903, "change": 47.1 }
+ ],
+ "not_cuts": [],
+ "shots": [
+  { "start": 0, "end": 10.033, "seconds": 10.03 },
+  { "start": 10.033, "end": 20.067, "seconds": 10.03 },
+  { "start": 20.067, "end": 30.1, "seconds": 10.03 },
+  { "start": 30.1, "end": 40.133, "seconds": 10.03 }
+ ],
+ "_meta": { "version": "0.10.60", "latestVersion": "0.10.61", "updateAvailable": true, "checkedAt": "2026-12-22T14:35:05.815Z" }
+}
