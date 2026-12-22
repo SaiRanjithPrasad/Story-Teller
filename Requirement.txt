@@ -1,0 +1,39 @@
+HyperFrames for animation - Installed (hyperframes-project scaffolded, v0.10.60 skills)
+FFmpeg for cuts - Already installed (v9.0, full build)
+Whisper for caption - Already installed (faster-whisper v1.1.0)
+Edge TTS Voice cover - Already installed (edge-tts v7.2.8)
+yt-dlp for pulling YouTube reference videos - Installed (v2026.12.12)
+Kokoro-onnx for free local voiceover (no-Pro alternative to HeyGen TTS) - Installed (v0.6.1)
+MusicGen (transformers) for free local background music (no-Pro alternative to HeyGen/Lyria BGM) - Installed (deps already present: transformers, torch, soundfile, numpy)
+
+---
+Install commands
+---
+
+HyperFrames
+  Windows: npx hyperframes init <project-name>
+  Mac:     npx hyperframes init <project-name>
+
+FFmpeg
+  Windows: winget install Gyan.FFmpeg
+  Mac:     brew install ffmpeg
+
+Whisper (faster-whisper)
+  Windows: pip install faster-whisper
+  Mac:     pip3 install faster-whisper
+
+Edge TTS
+  Windows: pip install edge-tts
+  Mac:     pip3 install edge-tts
+
+yt-dlp
+  Windows: pip install yt-dlp  (or: winget install yt-dlp.yt-dlp)
+  Mac:     brew install yt-dlp  (or: pip3 install yt-dlp)
+
+Kokoro-onnx (free local TTS, no HeyGen/Pro credits)
+  Windows: pip install kokoro-onnx soundfile
+  Mac:     pip3 install kokoro-onnx soundfile
+
+MusicGen (free local background music, no HeyGen/Lyria credits)
+  Windows: pip install transformers torch soundfile numpy
+  Mac:     pip3 install transformers torch soundfile numpy

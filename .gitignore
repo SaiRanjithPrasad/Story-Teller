@@ -1,0 +1,14 @@
+raw videos/
+export/
+**/node_modules/
+**/*_work/
+*.log
+.DS_Store
+.claude/scheduled_tasks.lock
+models/
+.claude/
+# generated / third-party media (re-create with the workflow in HOW_TO_USE.md)
+*.mp4
+*.wav
+tools/style-transfer/*_work/
+tools/style-transfer/test_styled*

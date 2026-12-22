@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=608, height=1078" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 608px;
+        height: 1078px;
+        overflow: hidden;
+        background: #000;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      code,
+      pre,
+      .monospace {
+        font-family: "JetBrains Mono", monospace;
+      }
+      .original-caption-mask {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 755px;
+        height: 150px;
+        z-index: 2;
+        -webkit-backdrop-filter: blur(22px) brightness(0.6);
+        backdrop-filter: blur(22px) brightness(0.6);
+        background: rgba(0, 0, 0, 0.22);
+      }
+      .caption {
+        position: absolute;
+        inset: 0;
+        z-index: 3;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        padding-bottom: 430px;
+        padding-left: 14%;
+        padding-right: 14%;
+        pointer-events: none;
+      }
+      .caption span {
+        font-family: "Arial Black", "Inter", sans-serif;
+        font-weight: 900;
+        font-size: 44px;
+        line-height: 1;
+        letter-spacing: 0.5px;
+        color: #fff;
+        text-transform: uppercase;
+        text-shadow:
+          0 0 10px rgba(0, 0, 0, 0.85),
+          0 2px 4px rgba(0, 0, 0, 0.9),
+          2px 2px 0 rgba(0, 0, 0, 0.6);
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="104.133"
+      data-width="608"
+      data-height="1078"
+      data-fps="30"
+    >
+      <audio
+        id="original-sound"
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="0"
+        data-duration="104.133"
+        data-has-audio="true"
+      ></audio>
+
+      <div id="original-caption-mask" class="clip original-caption-mask"
+        data-start="0" data-duration="104.133"></div>
+
+      <video id="shot-0" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="0" data-duration="3.933"
+        data-media-start="0"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-1" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="3.933" data-duration="3.934"
+        data-media-start="3.933"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-2" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="7.867" data-duration="3.3"
+        data-media-start="7.867"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-3" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="11.167" data-duration="3.833"
+        data-media-start="11.167"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-4" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="15" data-duration="1"
+        data-media-start="15"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-5" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="16" data-duration="1.2"
+        data-media-start="16"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-6" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="17.2" data-duration="0.2"
+        data-media-start="17.2"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-7" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="17.4" data-duration="0.7"
+        data-media-start="17.4"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-8" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="18.1" data-duration="0.267"
+        data-media-start="18.1"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-9" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="18.367" data-duration="0.166"
+        data-media-start="18.367"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-10" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="18.533" data-duration="0.7"
+        data-media-start="18.533"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-11" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="19.233" data-duration="0.267"
+        data-media-start="19.233"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-12" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="19.5" data-duration="1.033"
+        data-media-start="19.5"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-13" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="20.533" data-duration="1.167"
+        data-media-start="20.533"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-14" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="21.7" data-duration="0.067"
+        data-media-start="21.7"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-15" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="21.767" data-duration="0.1"
+        data-media-start="21.767"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-16" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="21.867" data-duration="0.066"
+        data-media-start="21.867"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-17" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="21.933" data-duration="17.534"
+        data-media-start="21.933"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-18" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="39.467" data-duration="8.333"
+        data-media-start="39.467"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-19" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="47.8" data-duration="1.9"
+        data-media-start="47.8"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-20" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="49.7" data-duration="2.533"
+        data-media-start="49.7"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-21" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="52.233" data-duration="34.834"
+        data-media-start="52.233"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+      <video id="shot-22" class="clip shot" muted playsinline
+        src="Michelin%20Stars%20Were%20Never%20About%20Food.mp4"
+        data-start="87.067" data-duration="17.066"
+        data-media-start="87.067"
+        style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1"></video>
+
+      <div id="caption-0" class="clip caption" data-start="0.0" data-duration="0.68"><span>NO,</span></div>
+      <div id="caption-1" class="clip caption" data-start="0.68" data-duration="0.2"><span>NO,</span></div>
+      <div id="caption-2" class="clip caption" data-start="0.88" data-duration="0.3"><span>NO,</span></div>
+      <div id="caption-3" class="clip caption" data-start="1.18" data-duration="0.32"><span>NOT</span></div>
+      <div id="caption-4" class="clip caption" data-start="1.5" data-duration="0.69"><span>TONIGHT.</span></div>
+      <div id="caption-5" class="clip caption" data-start="2.28" data-duration="0.08"><span>I</span></div>
+      <div id="caption-6" class="clip caption" data-start="2.36" data-duration="0.12"><span>HAVE</span></div>
+      <div id="caption-7" class="clip caption" data-start="2.48" data-duration="0.14"><span>A</span></div>
+      <div id="caption-8" class="clip caption" data-start="2.62" data-duration="0.2"><span>TABLE</span></div>
+      <div id="caption-9" class="clip caption" data-start="2.82" data-duration="0.16"><span>AT</span></div>
+      <div id="caption-10" class="clip caption" data-start="2.98" data-duration="0.12"><span>A</span></div>
+      <div id="caption-11" class="clip caption" data-start="3.1" data-duration="0.18"><span>THREE</span></div>
+      <div id="caption-12" class="clip caption" data-start="3.28" data-duration="0.22"><span>-STAR</span></div>
+      <div id="caption-13" class="clip caption" data-start="3.5" data-duration="0.87"><span>RESTAURANT</span></div>
+      <div id="caption-14" class="clip caption" data-start="4.94" data-duration="0.68"><span>THREE</span></div>
+      <div id="caption-15" class="clip caption" data-start="5.62" data-duration="0.56"><span>STARS</span></div>
+      <div id="caption-16" class="clip caption" data-start="6.18" data-duration="0.54"><span>WORTH</span></div>
+      <div id="caption-17" class="clip caption" data-start="6.72" data-duration="0.16"><span>A</span></div>
+      <div id="caption-18" class="clip caption" data-start="6.88" data-duration="0.44"><span>SPECIAL</span></div>
+      <div id="caption-19" class="clip caption" data-start="7.32" data-duration="0.83"><span>JOURNEY</span></div>
+      <div id="caption-20" class="clip caption" data-start="8.68" data-duration="0.68"><span>WHO</span></div>
+      <div id="caption-21" class="clip caption" data-start="9.36" data-duration="0.28"><span>TOLD</span></div>
+      <div id="caption-22" class="clip caption" data-start="9.64" data-duration="0.24"><span>YOU</span></div>
+      <div id="caption-23" class="clip caption" data-start="9.88" data-duration="0.14"><span>IT</span></div>
+      <div id="caption-24" class="clip caption" data-start="10.02" data-duration="0.16"><span>WAS</span></div>
+      <div id="caption-25" class="clip caption" data-start="10.18" data-duration="0.24"><span>WORTH</span></div>
+      <div id="caption-26" class="clip caption" data-start="10.42" data-duration="0.2"><span>THE</span></div>
+      <div id="caption-27" class="clip caption" data-start="10.62" data-duration="0.42"><span>JOURNEY</span></div>
+      <div id="caption-28" class="clip caption" data-start="11.04" data-duration="0.74"><span>THE</span></div>
+      <div id="caption-29" class="clip caption" data-start="11.78" data-duration="0.48"><span>MICHELIN</span></div>
+      <div id="caption-30" class="clip caption" data-start="12.26" data-duration="0.52"><span>KITE</span></div>
+      <div id="caption-31" class="clip caption" data-start="12.78" data-duration="0.48"><span>THE</span></div>
+      <div id="caption-32" class="clip caption" data-start="13.26" data-duration="0.34"><span>GREATEST</span></div>
+      <div id="caption-33" class="clip caption" data-start="13.6" data-duration="0.34"><span>FOOD</span></div>
+      <div id="caption-34" class="clip caption" data-start="13.94" data-duration="0.48"><span>EXPERTS</span></div>
+      <div id="caption-35" class="clip caption" data-start="14.42" data-duration="0.22"><span>IN</span></div>
+      <div id="caption-36" class="clip caption" data-start="14.64" data-duration="0.1"><span>THE</span></div>
+      <div id="caption-37" class="clip caption" data-start="14.74" data-duration="0.79"><span>WORLD</span></div>
+      <div id="caption-38" class="clip caption" data-start="16.32" data-duration="0.68"><span>THE</span></div>
+      <div id="caption-39" class="clip caption" data-start="17.0" data-duration="0.22"><span>ONES</span></div>
+      <div id="caption-40" class="clip caption" data-start="17.22" data-duration="0.22"><span>WHO</span></div>
+      <div id="caption-41" class="clip caption" data-start="17.44" data-duration="0.24"><span>SELL</span></div>
+      <div id="caption-42" class="clip caption" data-start="17.68" data-duration="0.46"><span>THESE</span></div>
+      <div id="caption-43" class="clip caption" data-start="18.14" data-duration="1.09"><span>WHAT</span></div>
+      <div id="caption-44" class="clip caption" data-start="19.84" data-duration="0.34"><span>NOT</span></div>
+      <div id="caption-45" class="clip caption" data-start="20.18" data-duration="0.84"><span>ANOTHER</span></div>
+      <div id="caption-46" class="clip caption" data-start="21.02" data-duration="0.5"><span>WORD</span></div>
+      <div id="caption-47" class="clip caption" data-start="21.52" data-duration="0.64"><span>WATCH</span></div>
+      <div id="caption-48" class="clip caption" data-start="22.16" data-duration="0.69"><span>THIS</span></div>
+      <div id="caption-49" class="clip caption" data-start="23.86" data-duration="1.03"><span>FRANCE</span></div>
+      <div id="caption-50" class="clip caption" data-start="25.2" data-duration="0.4"><span>1900</span></div>
+      <div id="caption-51" class="clip caption" data-start="25.6" data-duration="0.7"><span>FEWER</span></div>
+      <div id="caption-52" class="clip caption" data-start="26.3" data-duration="0.26"><span>THAN</span></div>
+      <div id="caption-53" class="clip caption" data-start="26.56" data-duration="0.26"><span>3</span></div>
+      <div id="caption-54" class="clip caption" data-start="26.82" data-duration="0.34"><span>,000</span></div>
+      <div id="caption-55" class="clip caption" data-start="27.16" data-duration="0.4"><span>CARS</span></div>
+      <div id="caption-56" class="clip caption" data-start="27.56" data-duration="0.18"><span>IN</span></div>
+      <div id="caption-57" class="clip caption" data-start="27.74" data-duration="0.08"><span>THE</span></div>
+      <div id="caption-58" class="clip caption" data-start="27.82" data-duration="0.18"><span>WHOLE</span></div>
+      <div id="caption-59" class="clip caption" data-start="28.0" data-duration="0.81"><span>COUNTRY</span></div>
+      <div id="caption-60" class="clip caption" data-start="28.98" data-duration="0.5"><span>TWO</span></div>
+      <div id="caption-61" class="clip caption" data-start="29.48" data-duration="0.32"><span>BROTHERS</span></div>
+      <div id="caption-62" class="clip caption" data-start="29.8" data-duration="0.34"><span>SELL</span></div>
+      <div id="caption-63" class="clip caption" data-start="30.14" data-duration="0.44"><span>TIRES</span></div>
+      <div id="caption-64" class="clip caption" data-start="30.58" data-duration="0.52"><span>AND</span></div>
+      <div id="caption-65" class="clip caption" data-start="31.1" data-duration="0.3"><span>TIRES</span></div>
+      <div id="caption-66" class="clip caption" data-start="31.4" data-duration="0.3"><span>ONLY</span></div>
+      <div id="caption-67" class="clip caption" data-start="31.7" data-duration="0.26"><span>WEAR</span></div>
+      <div id="caption-68" class="clip caption" data-start="31.96" data-duration="0.26"><span>OUT</span></div>
+      <div id="caption-69" class="clip caption" data-start="32.22" data-duration="0.2"><span>WHEN</span></div>
+      <div id="caption-70" class="clip caption" data-start="32.42" data-duration="0.26"><span>PEOPLE</span></div>
+      <div id="caption-71" class="clip caption" data-start="32.68" data-duration="0.42"><span>DRIVE</span></div>
+      <div id="caption-72" class="clip caption" data-start="33.1" data-duration="0.74"><span>SO</span></div>
+      <div id="caption-73" class="clip caption" data-start="33.84" data-duration="0.16"><span>THEY</span></div>
+      <div id="caption-74" class="clip caption" data-start="34.0" data-duration="0.22"><span>PRINT</span></div>
+      <div id="caption-75" class="clip caption" data-start="34.22" data-duration="0.14"><span>A</span></div>
+      <div id="caption-76" class="clip caption" data-start="34.36" data-duration="0.16"><span>LITTLE</span></div>
+      <div id="caption-77" class="clip caption" data-start="34.52" data-duration="0.32"><span>BOOK</span></div>
+      <div id="caption-78" class="clip caption" data-start="34.84" data-duration="0.52"><span>AND</span></div>
+      <div id="caption-79" class="clip caption" data-start="35.36" data-duration="0.16"><span>GIVE</span></div>
+      <div id="caption-80" class="clip caption" data-start="35.52" data-duration="0.08"><span>IT</span></div>
+      <div id="caption-81" class="clip caption" data-start="35.6" data-duration="0.42"><span>AWAY</span></div>
+      <div id="caption-82" class="clip caption" data-start="36.02" data-duration="0.68"><span>35</span></div>
+      <div id="caption-83" class="clip caption" data-start="36.7" data-duration="0.66"><span>,000</span></div>
+      <div id="caption-84" class="clip caption" data-start="37.36" data-duration="0.52"><span>COPIES</span></div>
+      <div id="caption-85" class="clip caption" data-start="37.88" data-duration="1.47"><span>GARAGES</span></div>
+      <div id="caption-86" class="clip caption" data-start="39.88" data-duration="0.64"><span>HOTELS</span></div>
+      <div id="caption-87" class="clip caption" data-start="40.52" data-duration="0.38"><span>WHERE</span></div>
+      <div id="caption-88" class="clip caption" data-start="40.9" data-duration="0.16"><span>TO</span></div>
+      <div id="caption-89" class="clip caption" data-start="41.06" data-duration="0.28"><span>EAT</span></div>
+      <div id="caption-90" class="clip caption" data-start="41.34" data-duration="0.5"><span>A</span></div>
+      <div id="caption-91" class="clip caption" data-start="41.84" data-duration="0.26"><span>REASON</span></div>
+      <div id="caption-92" class="clip caption" data-start="42.1" data-duration="0.24"><span>TO</span></div>
+      <div id="caption-93" class="clip caption" data-start="42.34" data-duration="0.16"><span>TAKE</span></div>
+      <div id="caption-94" class="clip caption" data-start="42.5" data-duration="0.16"><span>THE</span></div>
+      <div id="caption-95" class="clip caption" data-start="42.66" data-duration="0.69"><span>ROAD</span></div>
+      <div id="caption-96" class="clip caption" data-start="43.54" data-duration="0.6"><span>THEN</span></div>
+      <div id="caption-97" class="clip caption" data-start="44.14" data-duration="0.42"><span>IN</span></div>
+      <div id="caption-98" class="clip caption" data-start="44.56" data-duration="0.78"><span>1920</span></div>
+      <div id="caption-99" class="clip caption" data-start="45.34" data-duration="0.66"><span>ANDRE</span></div>
+      <div id="caption-100" class="clip caption" data-start="46.0" data-duration="0.38"><span>MICHELIN</span></div>
+      <div id="caption-101" class="clip caption" data-start="46.38" data-duration="0.36"><span>FINDS</span></div>
+      <div id="caption-102" class="clip caption" data-start="46.74" data-duration="0.2"><span>HIS</span></div>
+      <div id="caption-103" class="clip caption" data-start="46.94" data-duration="0.3"><span>FREE</span></div>
+      <div id="caption-104" class="clip caption" data-start="47.24" data-duration="0.46"><span>GUIDES</span></div>
+      <div id="caption-105" class="clip caption" data-start="47.7" data-duration="0.68"><span>PROPPING</span></div>
+      <div id="caption-106" class="clip caption" data-start="48.38" data-duration="0.14"><span>UP</span></div>
+      <div id="caption-107" class="clip caption" data-start="48.52" data-duration="0.12"><span>A</span></div>
+      <div id="caption-108" class="clip caption" data-start="48.64" data-duration="0.87"><span>WORKBENCH</span></div>
+      <div id="caption-109" class="clip caption" data-start="50.32" data-duration="0.64"><span>SO</span></div>
+      <div id="caption-110" class="clip caption" data-start="50.96" data-duration="0.14"><span>HE</span></div>
+      <div id="caption-111" class="clip caption" data-start="51.1" data-duration="0.24"><span>MAKES</span></div>
+      <div id="caption-112" class="clip caption" data-start="51.34" data-duration="0.32"><span>PEOPLE</span></div>
+      <div id="caption-113" class="clip caption" data-start="51.66" data-duration="0.64"><span>PAY</span></div>
+      <div id="caption-114" class="clip caption" data-start="52.3" data-duration="0.94"><span>MAN</span></div>
+      <div id="caption-115" class="clip caption" data-start="53.24" data-duration="0.32"><span>ONLY</span></div>
+      <div id="caption-116" class="clip caption" data-start="53.56" data-duration="0.42"><span>RESPECTS</span></div>
+      <div id="caption-117" class="clip caption" data-start="53.98" data-duration="0.28"><span>WHAT</span></div>
+      <div id="caption-118" class="clip caption" data-start="54.26" data-duration="0.14"><span>HE</span></div>
+      <div id="caption-119" class="clip caption" data-start="54.4" data-duration="0.26"><span>PAYS</span></div>
+      <div id="caption-120" class="clip caption" data-start="54.66" data-duration="1.03"><span>FOR</span></div>
+      <div id="caption-121" class="clip caption" data-start="55.92" data-duration="0.36"><span>1926</span></div>
+      <div id="caption-122" class="clip caption" data-start="56.28" data-duration="0.94"><span>A</span></div>
+      <div id="caption-123" class="clip caption" data-start="57.22" data-duration="0.32"><span>STAR</span></div>
+      <div id="caption-124" class="clip caption" data-start="57.54" data-duration="0.28"><span>FOR</span></div>
+      <div id="caption-125" class="clip caption" data-start="57.82" data-duration="0.12"><span>THE</span></div>
+      <div id="caption-126" class="clip caption" data-start="57.94" data-duration="0.22"><span>BEST</span></div>
+      <div id="caption-127" class="clip caption" data-start="58.16" data-duration="0.5"><span>TABLES</span></div>
+      <div id="caption-128" class="clip caption" data-start="58.66" data-duration="0.98"><span>1</span></div>
+      <div id="caption-129" class="clip caption" data-start="59.64" data-duration="0.84"><span>2</span></div>
+      <div id="caption-130" class="clip caption" data-start="60.48" data-duration="1.02"><span>3</span></div>
+      <div id="caption-131" class="clip caption" data-start="61.5" data-duration="0.8"><span>AND</span></div>
+      <div id="caption-132" class="clip caption" data-start="62.3" data-duration="0.12"><span>THE</span></div>
+      <div id="caption-133" class="clip caption" data-start="62.42" data-duration="0.24"><span>WORDS</span></div>
+      <div id="caption-134" class="clip caption" data-start="62.66" data-duration="0.28"><span>THAT</span></div>
+      <div id="caption-135" class="clip caption" data-start="62.94" data-duration="0.26"><span>CROWNED</span></div>
+      <div id="caption-136" class="clip caption" data-start="63.2" data-duration="0.34"><span>THEM</span></div>
+      <div id="caption-137" class="clip caption" data-start="63.54" data-duration="0.48"><span>WORTH</span></div>
+      <div id="caption-138" class="clip caption" data-start="64.02" data-duration="0.18"><span>A</span></div>
+      <div id="caption-139" class="clip caption" data-start="64.2" data-duration="0.52"><span>DETOUR</span></div>
+      <div id="caption-140" class="clip caption" data-start="64.72" data-duration="0.54"><span>WORTH</span></div>
+      <div id="caption-141" class="clip caption" data-start="65.26" data-duration="0.18"><span>A</span></div>
+      <div id="caption-142" class="clip caption" data-start="65.44" data-duration="0.38"><span>SPECIAL</span></div>
+      <div id="caption-143" class="clip caption" data-start="65.82" data-duration="0.52"><span>JOURNEY</span></div>
+      <div id="caption-144" class="clip caption" data-start="66.34" data-duration="0.76"><span>READ</span></div>
+      <div id="caption-145" class="clip caption" data-start="67.1" data-duration="0.16"><span>IT</span></div>
+      <div id="caption-146" class="clip caption" data-start="67.26" data-duration="0.4"><span>AGAIN</span></div>
+      <div id="caption-147" class="clip caption" data-start="67.66" data-duration="0.52"><span>THE</span></div>
+      <div id="caption-148" class="clip caption" data-start="68.18" data-duration="0.32"><span>HIGHEST</span></div>
+      <div id="caption-149" class="clip caption" data-start="68.5" data-duration="0.36"><span>PRAISE</span></div>
+      <div id="caption-150" class="clip caption" data-start="68.86" data-duration="0.24"><span>IN</span></div>
+      <div id="caption-151" class="clip caption" data-start="69.1" data-duration="0.34"><span>COOKING</span></div>
+      <div id="caption-152" class="clip caption" data-start="69.44" data-duration="0.54"><span>SOUNDS</span></div>
+      <div id="caption-153" class="clip caption" data-start="69.98" data-duration="0.26"><span>LIKE</span></div>
+      <div id="caption-154" class="clip caption" data-start="70.24" data-duration="0.14"><span>A</span></div>
+      <div id="caption-155" class="clip caption" data-start="70.38" data-duration="0.24"><span>REASON</span></div>
+      <div id="caption-156" class="clip caption" data-start="70.62" data-duration="0.24"><span>TO</span></div>
+      <div id="caption-157" class="clip caption" data-start="70.86" data-duration="0.46"><span>DRIVE</span></div>
+      <div id="caption-158" class="clip caption" data-start="71.32" data-duration="1.02"><span>TODAY</span></div>
+      <div id="caption-159" class="clip caption" data-start="72.34" data-duration="0.7"><span>RESTAURANTS</span></div>
+      <div id="caption-160" class="clip caption" data-start="73.04" data-duration="0.5"><span>DON'T</span></div>
+      <div id="caption-161" class="clip caption" data-start="73.54" data-duration="0.24"><span>PAY</span></div>
+      <div id="caption-162" class="clip caption" data-start="73.78" data-duration="0.16"><span>TO</span></div>
+      <div id="caption-163" class="clip caption" data-start="73.94" data-duration="0.14"><span>BE</span></div>
+      <div id="caption-164" class="clip caption" data-start="74.08" data-duration="0.46"><span>JUDGED</span></div>
+      <div id="caption-165" class="clip caption" data-start="74.54" data-duration="0.46"><span>THEIR</span></div>
+      <div id="caption-166" class="clip caption" data-start="75.0" data-duration="0.42"><span>COUNTRIES</span></div>
+      <div id="caption-167" class="clip caption" data-start="75.42" data-duration="0.36"><span>DO</span></div>
+      <div id="caption-168" class="clip caption" data-start="75.78" data-duration="0.72"><span>MILLIONS</span></div>
+      <div id="caption-169" class="clip caption" data-start="76.5" data-duration="0.74"><span>JUST</span></div>
+      <div id="caption-170" class="clip caption" data-start="77.24" data-duration="0.2"><span>TO</span></div>
+      <div id="caption-171" class="clip caption" data-start="77.44" data-duration="0.16"><span>BRING</span></div>
+      <div id="caption-172" class="clip caption" data-start="77.6" data-duration="0.18"><span>THE</span></div>
+      <div id="caption-173" class="clip caption" data-start="77.78" data-duration="0.48"><span>INSPECTORS</span></div>
+      <div id="caption-174" class="clip caption" data-start="78.26" data-duration="0.71"><span>IN</span></div>
+      <div id="caption-175" class="clip caption" data-start="80.6" data-duration="0.52"><span>SO</span></div>
+      <div id="caption-176" class="clip caption" data-start="81.12" data-duration="0.16"><span>I</span></div>
+      <div id="caption-177" class="clip caption" data-start="81.28" data-duration="0.14"><span>WAS</span></div>
+      <div id="caption-178" class="clip caption" data-start="81.42" data-duration="0.32"><span>DRIVING</span></div>
+      <div id="caption-179" class="clip caption" data-start="81.74" data-duration="0.34"><span>THREE</span></div>
+      <div id="caption-180" class="clip caption" data-start="82.08" data-duration="0.38"><span>HOURS</span></div>
+      <div id="caption-181" class="clip caption" data-start="82.46" data-duration="0.36"><span>TO</span></div>
+      <div id="caption-182" class="clip caption" data-start="82.82" data-duration="0.16"><span>WEAR</span></div>
+      <div id="caption-183" class="clip caption" data-start="82.98" data-duration="0.18"><span>OUT</span></div>
+      <div id="caption-184" class="clip caption" data-start="83.16" data-duration="0.16"><span>THEIR</span></div>
+      <div id="caption-185" class="clip caption" data-start="83.32" data-duration="0.46"><span>TIRES</span></div>
+      <div id="caption-186" class="clip caption" data-start="83.78" data-duration="0.94"><span>YOUR</span></div>
+      <div id="caption-187" class="clip caption" data-start="84.72" data-duration="0.5"><span>CRAVINGS</span></div>
+      <div id="caption-188" class="clip caption" data-start="85.22" data-duration="0.8"><span>YOUR</span></div>
+      <div id="caption-189" class="clip caption" data-start="86.02" data-duration="0.34"><span>DREAM</span></div>
+      <div id="caption-190" class="clip caption" data-start="86.36" data-duration="0.2"><span>OF</span></div>
+      <div id="caption-191" class="clip caption" data-start="86.56" data-duration="0.14"><span>THE</span></div>
+      <div id="caption-192" class="clip caption" data-start="86.7" data-duration="0.34"><span>PERFECT</span></div>
+      <div id="caption-193" class="clip caption" data-start="87.04" data-duration="0.75"><span>DINNER</span></div>
+      <div id="caption-194" class="clip caption" data-start="88.34" data-duration="0.36"><span>SOMEONE</span></div>
+      <div id="caption-195" class="clip caption" data-start="88.7" data-duration="0.3"><span>WROTE</span></div>
+      <div id="caption-196" class="clip caption" data-start="89.0" data-duration="0.22"><span>THEM</span></div>
+      <div id="caption-197" class="clip caption" data-start="89.22" data-duration="0.22"><span>DOWN</span></div>
+      <div id="caption-198" class="clip caption" data-start="89.44" data-duration="0.24"><span>FOR</span></div>
+      <div id="caption-199" class="clip caption" data-start="89.68" data-duration="0.16"><span>YOU</span></div>
+      <div id="caption-200" class="clip caption" data-start="89.84" data-duration="0.71"><span>FIRST</span></div>
+      <div id="caption-201" class="clip caption" data-start="90.8" data-duration="0.48"><span>WHAT</span></div>
+      <div id="caption-202" class="clip caption" data-start="91.28" data-duration="0.2"><span>ELSE</span></div>
+      <div id="caption-203" class="clip caption" data-start="91.48" data-duration="0.18"><span>DID</span></div>
+      <div id="caption-204" class="clip caption" data-start="91.66" data-duration="0.16"><span>YOU</span></div>
+      <div id="caption-205" class="clip caption" data-start="91.82" data-duration="0.28"><span>WANT</span></div>
+      <div id="caption-206" class="clip caption" data-start="92.1" data-duration="0.6"><span>BECAUSE</span></div>
+      <div id="caption-207" class="clip caption" data-start="92.7" data-duration="0.36"><span>SOMEONE</span></div>
+      <div id="caption-208" class="clip caption" data-start="93.06" data-duration="0.28"><span>TOLD</span></div>
+      <div id="caption-209" class="clip caption" data-start="93.34" data-duration="0.22"><span>YOU</span></div>
+      <div id="caption-210" class="clip caption" data-start="93.56" data-duration="0.57"><span>TO?</span></div>
+      <div id="caption-211" class="clip caption" data-start="94.44" data-duration="0.5"><span>YOU</span></div>
+      <div id="caption-212" class="clip caption" data-start="94.94" data-duration="0.16"><span>CAN</span></div>
+      <div id="caption-213" class="clip caption" data-start="95.1" data-duration="0.2"><span>KEEP</span></div>
+      <div id="caption-214" class="clip caption" data-start="95.3" data-duration="0.38"><span>DRIVING</span></div>
+      <div id="caption-215" class="clip caption" data-start="95.68" data-duration="0.22"><span>WHERE</span></div>
+      <div id="caption-216" class="clip caption" data-start="95.9" data-duration="0.16"><span>THEY</span></div>
+      <div id="caption-217" class="clip caption" data-start="96.06" data-duration="0.24"><span>POINT</span></div>
+      <div id="caption-218" class="clip caption" data-start="96.3" data-duration="0.32"><span>YOU</span></div>
+      <div id="caption-219" class="clip caption" data-start="96.62" data-duration="0.56"><span>OR</span></div>
+      <div id="caption-220" class="clip caption" data-start="97.18" data-duration="0.18"><span>GO</span></div>
+      <div id="caption-221" class="clip caption" data-start="97.36" data-duration="0.44"><span>QUIET</span></div>
+      <div id="caption-222" class="clip caption" data-start="97.8" data-duration="0.72"><span>WATCH</span></div>
+      <div id="caption-223" class="clip caption" data-start="98.52" data-duration="0.76"><span>LEARN</span></div>
+      <div id="caption-224" class="clip caption" data-start="99.28" data-duration="0.64"><span>LIKE</span></div>
+      <div id="caption-225" class="clip caption" data-start="99.92" data-duration="0.74"><span>SUBSCRIBE</span></div>
+      <div id="caption-226" class="clip caption" data-start="100.66" data-duration="0.4"><span>AND</span></div>
+      <div id="caption-227" class="clip caption" data-start="101.06" data-duration="0.36"><span>EVOLVE</span></div>
+      <div id="caption-228" class="clip caption" data-start="101.42" data-duration="0.66"><span>QUIETLY</span></div>
+      <div id="caption-229" class="clip caption" data-start="102.08" data-duration="0.64"><span>UNTIL</span></div>
+      <div id="caption-230" class="clip caption" data-start="102.72" data-duration="0.26"><span>YOU'RE</span></div>
+      <div id="caption-231" class="clip caption" data-start="102.98" data-duration="0.12"><span>THE</span></div>
+      <div id="caption-232" class="clip caption" data-start="103.1" data-duration="0.28"><span>WOLF</span></div>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      // Example: tl.from("#title", { opacity: 0, y: -50, duration: 1 }, 0);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
