@@ -1,39 +1,81 @@
-HyperFrames for animation - Installed (hyperframes-project scaffolded, v0.10.60 skills)
-FFmpeg for cuts - Already installed (v9.0, full build)
-Whisper for caption - Already installed (faster-whisper v1.1.0)
-Edge TTS Voice cover - Already installed (edge-tts v7.2.8)
-yt-dlp for pulling YouTube reference videos - Installed (v2026.12.12)
-Kokoro-onnx for free local voiceover (no-Pro alternative to HeyGen TTS) - Installed (v0.6.1)
-MusicGen (transformers) for free local background music (no-Pro alternative to HeyGen/Lyria BGM) - Installed (deps already present: transformers, torch, soundfile, numpy)
+Tools used in Story Teller (versions on the Mac as of 2026-12-24: Apple M5 Pro, 24 GB)
+
+---
+Video
+---
+HyperFrames        - animation and rendering (episodes pin npx hyperframes@0.10.60; uses GSAP 3.15.0)
+Node.js            - runs HyperFrames (v26.7.0; 22+ needed)
+FFmpeg             - cuts, measuring references, final encode, loudness (v9.1)
+yt-dlp             - pulls reference videos (v2026.12.12)
+Higgsfield (MCP)   - higher-quality AI video. PAID: uses your subscription credits. Connected, not used yet
+
+---
+Voice, music and checking
+---
+ACE-Step 1.5       - spiritual rap vocals + beat: Sanskrit, English, Telugu (MIT, local, about 15 GB of models)
+                     commit 2e59c9d; models: acestep-v15-sft, acestep-5Hz-lm-1.7B (turbo for quick drafts)
+                     script: tools/rap_vocal.py
+Kokoro-onnx        - narration voice for episodes (v0.4.7, local)
+faster-whisper     - captions, word timings and the garble check (v1.2.1)
+                     models: small (captions), large-v3-turbo (tools/verify_vocal.py)
+Synth music (numpy)- background bed made in code, no licence limit (Wolf and Pig diamond episodes)
+MusicGen           - local background music (transformers 5.9.0, torch 2.12.0).
+                     Weights are CC-BY-NC: not cleared for monetised videos
+Edge TTS           - spare voiceover option (v7.4.2)
+
+---
+Research and safety
+---
+visvarupa (MCP)    - verses and story checks from nine sacred texts (free, no key)
+SkillSpector       - scans online skills before use (v2.14.0, commit c41a67a)
+uv                 - installs ACE-Step and SkillSpector (v0.13.5)
+Claude Code        - builds and edits everything
 
 ---
 Install commands
 ---
 
 HyperFrames
-  Windows: npx hyperframes init <project-name>
-  Mac:     npx hyperframes init <project-name>
+  npx hyperframes init <project-name>
 
 FFmpeg
   Windows: winget install Gyan.FFmpeg
   Mac:     brew install ffmpeg
 
-Whisper (faster-whisper)
-  Windows: pip install faster-whisper
-  Mac:     pip3 install faster-whisper
-
-Edge TTS
-  Windows: pip install edge-tts
-  Mac:     pip3 install edge-tts
-
 yt-dlp
-  Windows: pip install yt-dlp  (or: winget install yt-dlp.yt-dlp)
-  Mac:     brew install yt-dlp  (or: pip3 install yt-dlp)
+  Windows: winget install yt-dlp.yt-dlp
+  Mac:     brew install yt-dlp
 
-Kokoro-onnx (free local TTS, no HeyGen/Pro credits)
-  Windows: pip install kokoro-onnx soundfile
-  Mac:     pip3 install kokoro-onnx soundfile
+faster-whisper, Kokoro, Edge TTS, MusicGen
+  Windows: pip install faster-whisper kokoro-onnx soundfile numpy edge-tts transformers torch
+  Mac:     pip3 install faster-whisper kokoro-onnx soundfile numpy edge-tts transformers torch
+  Model files: see HOW_TO_USE.md (step 3)
 
-MusicGen (free local background music, no HeyGen/Lyria credits)
-  Windows: pip install transformers torch soundfile numpy
-  Mac:     pip3 install transformers torch soundfile numpy
+uv
+  Mac:     curl -LsSf https://astral.sh/uv/install.sh | sh
+
+ACE-Step 1.5 (from the project folder; needs Python 3.11 or 3.12, which uv fetches)
+  git clone https://github.com/ace-step/ACE-Step-1.5 models/ACE-Step-1.5
+  cd models/ACE-Step-1.5
+  git fetch --depth 1 origin 2e59c9d00d62c86ddb3d3b779203a20663f001f7 && git checkout 2e59c9d00d62c86ddb3d3b779203a20663f001f7
+  uv sync --python 3.12
+  Models download on first run. Only tested on Mac (the script uses the Apple GPU).
+
+SkillSpector
+  uv tool install --python 3.13 'skillspector @ git+https://github.com/NVIDIA/SkillSpector.git@c41a67a6e4a1832d0af964e4880f3f930863f602'
+
+MCP servers (run in the project folder)
+  claude mcp add --transport http visvarupa https://visvarupa.pages.dev/api/mcp
+  claude mcp add --transport http higgsfield https://mcp.higgsfield.ai/mcp
+  claude mcp login higgsfield
+
+---
+The rap voice you approved: how to make it again
+---
+From models/ACE-Step-1.5:
+  uv run python ../../tools/rap_vocal.py <lyrics.txt> <out_dir> --lang sa|en|te --hq --bpm 80 \
+    --caption "Sanskrit spiritual rap, devotional hip hop, warm natural human male voice, precise clear pronunciation, rhythmic chant flow, vocals start immediately with the lyrics, no ad-libs, no humming, dry upfront vocal, minimal beat, deep bass, damaru, temple bells"
+  (change "Sanskrit" to the language you are making)
+Then check it, from the project folder:
+  python3 tools/verify_vocal.py <lyrics.txt> <take files> --lang sa|en|te
+Lyrics and verse sources: shiva-katha/shlokas/. Keep the takes you like: a new run may sound different.

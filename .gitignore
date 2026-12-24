@@ -10,12 +10,14 @@ models/
 # generated / third-party media (re-create with the workflow in HOW_TO_USE.md)
 *.mp4
 *.wav
+*.mp3
 tools/style-transfer/*_work/
 tools/style-transfer/test_styled*
 **/.hyperframes/
 **/.transcode-cache/
 # supplied character art (rights not ours to publish) and images derived from it
-shiva-katha/vectors/characters/
+characters/*/
+!characters/README.md
 shiva-katha/vectors/props/*.png
 shiva-katha/vectors/props/*.jp*g
 shiva-katha/vectors/backgrounds/*.png

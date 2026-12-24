@@ -1,6 +1,6 @@
 # Characters and props to add (priority order)
 
-Drop files in `vectors/characters/` (people), `vectors/props/`, `vectors/backgrounds/`.
+Drop files in `characters/Indian Spiritual/` (people), `vectors/props/`, `vectors/backgrounds/`.
 Format: transparent PNG or SVG, portrait, 1000 px tall or more (small images look blurry on screen).
 Name them `character_pose.png`, lowercase with underscores.
 

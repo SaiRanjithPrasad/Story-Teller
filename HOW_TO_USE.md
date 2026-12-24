@@ -66,6 +66,7 @@ story teller/
 ├── scripts/check_setup.sh  # verifies all tools are installed
 ├── raw videos/             # downloaded reference videos (yt-dlp output)
 ├── style reference/        # project-local reusable styles (STYLE.md each)
+├── characters/             # character art, one subfolder per style (see characters/README.md)
 ├── tools/style-transfer/   # free local SD1.5+ControlNet video style transfer
 ├── export/                 # final rendered outputs (git-ignored)
 ├── hyperframes-project/    # blank HyperFrames project for new episodes
@@ -145,7 +146,10 @@ Inside Claude Code, with the video file path ready, pick one:
   "From a reference" workflow to make a new episode on a different topic in
   that same pacing/look. Current styles: `Wolf and Pig videos` (9:16 noir cartoon) and
   `Indian Spiritual` (16:9 cinematic mythology paintings, sentence captions),
-  `Health` (9:16 3D-anatomy explainer, white/yellow caps text, 4 continuous 10 s shots).
+  `Health` (9:16 3D-anatomy explainer, white/yellow caps text, 4 continuous 10 s shots),
+  `Tech Explainer` (9:16 talking-head listicle, #1-#5 steps, picture cards, green/red/white text; presenter = `sai_avatar`),
+  `Closed Loops` (9:16 two-voice question-and-answer skit, video card + crimson captions + marker drawings),
+  `Spiritual Rap` (9:16 mythology lyric video, fast painted stills, serif capitals at the top).
   Add a new folder the same way for each style your team wants to reuse.
 
 These build into the `hyperframes-project/` folder.
